@@ -11,7 +11,7 @@ Key enablers of the Open Health Manager include:
 ![](https://github.com/Open-Health-Manager/Documentation/files/8258319/open-health-manager.pdf)
 
 
-## Related Definitions
+## Related Terminology
 
 **Patient Data Manager:** An entity that supports acquisition, aggregation, curation, sharing and management of patient’s health data on behalf of the patient.
 
