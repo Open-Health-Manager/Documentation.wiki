@@ -8,6 +8,8 @@ Key enablers of the Open Health Manager include:
 * A Patient Data Use Agreement that gives the patient ownership of a local copy of their health data
 
 
+[open-health-manager.pdf](https://github.com/Open-Health-Manager/Documentation/files/8258319/open-health-manager.pdf)
+
 
 ## Related Definitions
 
