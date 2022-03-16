@@ -4,16 +4,14 @@ Key enablers of the Open Health Manager include:
 * A complete and integrated Standard Patient Health Record
 * A simple and actionable care plan, viewable by all stakeholders (patient, care team, payers, etc.)
 * Data sources that feed data (via Patient Data Receipts) to the Standard Patient Health Record
-* Digital health services (that access patient data via a Patient Data Access API) and empower patients to perform self-care
+* Digital health services (that access patient data via a Patient Data Access API) and enable primary self-care
 * A Patient Data Use Agreement that gives the patient ownership of a local copy of their health data
 
 
 
-# Definitions
+## Related Definitions
 
-## Open Health Manager:
-
-## Patient Data Manager: An entity that supports acquisition, aggregation, curation, sharing and management of patient’s health data on behalf of the patient.
+**Patient Data Manager:** An entity that supports acquisition, aggregation, curation, sharing and management of patient’s health data on behalf of the patient.
 
 At a minimum, a Patient Data Manager must be able to:
 * Acquire patient’s health data across all data sources (initially and on a continual basis)
@@ -30,13 +28,13 @@ At a minimum, a Patient Data Manager must be able to:
 * Transfer or donate patient’s health data at time of patient death
 * Securely delete all patient’s health data upon request of the patient
 
-## Patient Data Use Agreement:
+**Patient Data Use Agreement:** A contract between a patient and Patient Data Manager conveying patient ownership of their health data authorizing the Patient Data Manager to manage the patient’s health data on behalf of the patient and holding the Patient Data Manager accountable for breach or malfeasance.
 
-## Standard Patient Health Record:
+**Standard Patient Health Record:** A complete, integrated and computable record in a standard representation that contains all the data relevant to an individuals health and healthcare.
 
-## Patient Data Receipt:
+**Patient Data Receipt:** A receipt generated at the result of every health transaction for the purposes of sending it to a Patient Data Manager to update the Standard Patient Health Record.
 
-## Patient Access APIs:
+**Patient Access APIs:** A set of Application Programming Interfaces (API) that provide a standard way for a service to interact with the Standard Patient Health Record.
 
 
 
